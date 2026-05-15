@@ -7,7 +7,7 @@ void main(){
     STD S;
     FILE *p;
     float t,per;
-    p=fopen("Student.db","rb");
+    p=fopen("Student.db","r");
     if(p==NULL){
         printf("File not found...");
     }

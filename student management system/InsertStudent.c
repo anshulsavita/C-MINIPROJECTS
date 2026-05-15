@@ -34,4 +34,6 @@ void main(){
         scanf("%c",&ch);
 
     }while(ch=='y' || ch=='Y');
+
+    fclose(p);
 }
